@@ -98,7 +98,7 @@ class YFCCHoles(YFCCBase):
 
 
 class YFCCSplit(VectorWorkloadSequence):
-    """Drift sequence for mnist that loads cheese values,
+    """Drift sequence for yfcc that loads cheese values,
     builds index, loads holes, and queries."""
 
     def __init__(self, name: str, cache_dir: str, load_on_init: bool = True, **kwargs):
