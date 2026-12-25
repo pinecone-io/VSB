@@ -57,7 +57,7 @@ class Cohere768Test(ParquetSubsetWorkload, CohereBase):
 
 
 class Cohere768Cheese(CohereBase):
-    """A subset of mnist with only the records that do not exist in
+    """A subset of cohere-768 with only the records that do not exist in
     the top-k neighbors of any query."""
 
     def __init__(self, name: str, cache_dir: str, load_on_init: bool = True):

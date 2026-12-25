@@ -142,7 +142,7 @@ class VectorWorkloadSequence(ABC):
 
     def record_count_upto(self, index: int) -> int:
         """
-        Return the total number of records in the sequencedf
+        Return the total number of records in the sequence
         up to and including the specified index's workload.
         """
         if index >= self.workload_count():
